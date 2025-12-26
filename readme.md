@@ -14,13 +14,13 @@ Projenin amacı:
 
 ## 🧱 Mimari Yapı
 
-client (8089)
+client (8089) <br>
 │
 ▼
-API Gateway - main (8080)
+API Gateway - main (8080) <br>
 │
-├── module1 (8081)
-└── module2 (8082)
+├── module1 (8081) <br>
+└── module2 (8082) <br>
 
 
 ---
